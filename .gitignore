@@ -1,0 +1,19 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# 超过 GitHub 100MB 限制的模型文件（可用 model_train.py 重新训练）
+投满分/fast test/model/model.bin
+投满分/fast test/model/model2.bin
+
+# OS
+.DS_Store
+Thumbs.db
